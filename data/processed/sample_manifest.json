@@ -1,0 +1,9 @@
+{
+  "fingerprint": "9aed5c1d3a6e8a184d06b0336eb85c2e082769bb09b7cc2c35393af540a59683",
+  "analysis_version": "1.0",
+  "frames": 98,
+  "metrics": [
+    "backbone RMSD",
+    "radius of gyration"
+  ]
+}
